@@ -108,7 +108,7 @@ http://100.116.164.53:6878/ace/getstream?id=872608e734992db636eb79426802cd08f402
 #EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/GOLF2.png" tvg-id="M+ Golf 2 HD" group-title="Movistar", M+ Golf 2
 http://100.116.164.53:6878/ace/getstream?id=1735ff3141fa3820090fad58dc548a1390accae9
 #EXTINF:-1 tvg-name="DAZN F1 HD" tvg-id="DAZN F1 HD" tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/MVF1.png" group-title="Movistar", DAZN F1 HD
-http://100.116.164.53:6878/ace/getstream?id=d65257bb934b73647374224fd62d836815804be2
+http://100.116.164.53:6878/ace/getstream?id=d479e645152f198332e70a4c8146d9cd15bcb825
 #EXTINF:-1 tvg-name="DAZN F1 HD" tvg-id="DAZN F1 HD" tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/MVF1.png" group-title="Movistar", DAZN F1
 http://100.116.164.53:6878/ace/getstream?id=ee4646aae30d862e0d9d453998a344a60aaa7cde
 #EXTINF:-1 tvg-name="DAZN MotoGP" tvg-id="DAZN MotoGP" tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/DAZMOT.png" group-title="Movistar", DAZN MotoGP HD
