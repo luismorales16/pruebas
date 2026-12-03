@@ -29,6 +29,18 @@ plugin://plugin.video.movistarplus/?action=play&stype=tv&id=MNAVID&url=https%3A%
 plugin://plugin.video.movistarplus/?action=play&stype=tv&id=MDOC&url=https%3A%2F%2Fmdocumentales-dash-movistarplus.emisiondof6.com%2Fmanifest.mpd&session_request=%7B%22contentID%22%3A%22MDOC%22%2C+%22streamType%22%3A%22CHN%22%7D&cas_id=5245
 #EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/MTHRI.png" tvg-id="M+ Thriller" group-title="Movistar", M+ Thriller
 plugin://plugin.video.movistarplus/?action=play&stype=tv&id=MTHRI&url=https%3A%2F%2F02popup-dash-movistarplus.emisiondof6.com%2Fmanifest.mpd&session_request=%7B%22contentID%22%3A%22MTHRI%22%2C+%22streamType%22%3A%22CHN%22%7D&cas_id=5252
+#EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/MCLAS.png" tvg-id="M+ Clásicos HD" group-title="Movistar", M+ Clásicos
+http://100.116.164.53:6878/ace/getstream?id=5dc05d8801f1e6834f1f59da2e8f7adc17fa6fd3
+#EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/CPACCI.png" tvg-id="M+ Acción HD" group-title="Movistar", M+ Acción
+http://100.116.164.53:6878/ace/getstream?id=f3a6d058791f0818a3301f9d5eeb60cfb54d905d
+#EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/CPCOME.png" tvg-id="M+ Comedia HD" group-title="Movistar", M+ Comedia
+http://100.116.164.53:6878/ace/getstream?id=b5b4cf132f1c655ed2f0aaa759a6012db140740a
+#EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/CPCOLE.png" tvg-id="M+ Drama HD" group-title="Movistar", M+ Drama
+http://100.116.164.53:6878/ace/getstream?id=fc469b1e22f9a75bf7079995876955b9b293ef7e
+#EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/MINDI.png" tvg-id="M+ Indie HD" group-title="Movistar", M+ Indie
+http://100.116.164.53:6878/ace/getstream?id=205cf36437bf4e0643398f62f212832d4b8e271f
+#EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/DCESP.png" tvg-id="M+ Cine Español" group-title="Movistar", M+ Cine Español
+http://100.116.164.53:6878/ace/getstream?id=dc044c79fcde8ed69ed4c878643b09f09e7ccb72
 #EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/TCM.png" tvg-id="TCM HD" group-title="Movistar", TCM
 plugin://plugin.video.movistarplus/?action=play&stype=tv&id=TCM&url=https%3A%2F%2Ftcm-dash-movistarplus.emisiondof6.com%2Fmanifest.mpd&session_request=%7B%22contentID%22%3A%22TCM%22%2C+%22streamType%22%3A%22CHN%22%7D&cas_id=4603
 #EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/SET.png" tvg-id="AXN Movies HD" group-title="Movistar", AXN Movies
