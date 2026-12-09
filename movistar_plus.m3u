@@ -79,8 +79,6 @@ plugin://plugin.video.movistarplus/?action=play&stype=tv&id=MELLAV&url=https%3A%
 http://192.168.1.25:6878/ace/getstream?id=31c19ffb3472c289c5bbbbc174449c8ed0d19e38
 #EXTINF:-1 tvg-name="M+ LaLiga HD" tvg-id="M+ LaLiga HD" tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/MLIGA.png"  group-title="Movistar", M+ LALIGA
 http://192.168.1.25:6878/ace/getstream?id=0b5f802f2de6488b4023d0f05195486e19d81ed7
-#EXTINF:-1 tvg-name="M+ LaLiga HD" tvg-id="M+ LaLiga HD" tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/MLIGA.png"  group-title="Movistar", M+ LALIGA
-http://192.168.1.25:6878/ace/getstream?id=cb2d111a304bb5a1b9770e9f331148155045717d
 #EXTINF:-1 tvg-name="DAZN LaLiga HD" tvg-id="DAZN LaLiga HD" tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/DAZNLI.png"  group-title="Movistar", DAZN LALIGA HD 
 http://192.168.1.25:6878/ace/getstream?id=dda5d2cace9bc4cb0918e62bc50d657d4a10496a
 #EXTINF:-1 tvg-name="DAZN LaLiga HD" tvg-id="DAZN LaLiga HD" tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/DAZNLI.png"  group-title="Movistar", DAZN LALIGA
@@ -246,15 +244,15 @@ http://192.168.1.25:6878/ace/getstream?id=42464375d3070ef1cbba2e7b2106bf8c800370
 #EXTINF:-1 tvg-name="M+ Liga de Campeones 5" tvg-id="M+ Liga de Campeones 5" tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/CHAP4.png"  group-title="Movistar", M+ Liga de Campeones 5
 http://192.168.1.25:6878/ace/getstream?id=e3daf2d8478bfee25f912be0d28d4a8c10100381
 #EXTINF:-1 tvg-name="M+ Liga de Campeones 6" tvg-id="M+ Liga de Campeones 6" tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/CHAP5.png"  group-title="Movistar", M+ Liga de Campeones 6 HD
-http://192.168.1.25:6878/ace/getstream?id=062d160d570b01bcb2b3fb033a0ae5977bbb9beb
-#EXTINF:-1 tvg-name="M+ Liga de Campeones 6" tvg-id="M+ Liga de Campeones 6" tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/CHAP5.png"  group-title="Movistar", M+ Liga de Campeones 6
 http://192.168.1.25:6878/ace/getstream?id=71b6746904a54c0ab4766a88aa033aa391f11287
+#EXTINF:-1 tvg-name="M+ Liga de Campeones 6" tvg-id="M+ Liga de Campeones 6" tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/CHAP5.png"  group-title="Movistar", M+ Liga de Campeones 6
+http://192.168.1.25:6878/ace/getstream?id=c35597dd3dbd9f74d1b923df29e82fc4982c2a02
 #EXTINF:-1 tvg-name="M+ Liga de Campeones 7" tvg-id="M+ Liga de Campeones 7" tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/CHAP6.png"  group-title="Movistar", M+ Liga de Campeones 7 HD
-http://192.168.1.25:6878/ace/getstream?id=57c6c8afe4ec1f7bd652c0ed0e6170c18826aa8a
-#EXTINF:-1 tvg-name="M+ Liga de Campeones 7" tvg-id="M+ Liga de Campeones 7" tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/CHAP6.png"  group-title="Movistar", M+ Liga de Campeones 7
 http://192.168.1.25:6878/ace/getstream?id=60484aaafddbf861a37db13ea37a220e32d9dded
+#EXTINF:-1 tvg-name="M+ Liga de Campeones 7" tvg-id="M+ Liga de Campeones 7" tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/CHAP6.png"  group-title="Movistar", M+ Liga de Campeones 7
+http://192.168.1.25:6878/ace/getstream?id=db6bc2e657fc351e8edbd8aedf91fbbf53e01dde
 #EXTINF:-1 tvg-name="M+ Liga de Campeones 8" tvg-id="M+ Liga de Campeones 8" tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/CHAP7.png"  group-title="Movistar", M+ Liga de Campeones 8
-http://192.168.1.25:6878/ace/getstream?id=9732997a3f8e243f8a4b2bb780892909b32f9990
+http://192.168.1.25:6878/ace/getstream?id=2293c2daea2fd2e0a114c35ac6162a83b96c9335
 #EXTINF:-1 tvg-name="M+ Liga de Campeones 9" tvg-id="M+ Liga de Campeones 9" tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/CHAP8.png"  group-title="Movistar", M+ Liga de Campeones 9
 http://192.168.1.25:6878/ace/getstream?id=7bd9eb646507e01086eb535511f378a75b8bea63
 #EXTINF:-1 tvg-name="M+ Liga de Campeones 10" tvg-id="M+ Liga de Campeones 10" tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/CHAP9.png"  group-title="Movistar", M+ Liga de Campeones 10
