@@ -34,7 +34,7 @@ http://100.116.164.53:6878/ace/getstream?id=5dc05d8801f1e6834f1f59da2e8f7adc17fa
 #EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/CPACCI.png" tvg-id="M+ Acción HD" group-title="Movistar", M+ Acción
 http://100.116.164.53:6878/ace/getstream?id=f3a6d058791f0818a3301f9d5eeb60cfb54d905d
 #EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/CPCOME.png" tvg-id="M+ Comedia HD" group-title="Movistar", M+ Comedia
-http://100.116.164.53:6878/ace/getstream?id=b5b4cf132f1c655ed2f0aaa759a6012db140740a
+http://100.116.164.53:6878/ace/getstream?id=e8cd9088fee41413df360e4539c9e7184a63ffcb
 #EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/CPCOLE.png" tvg-id="M+ Drama HD" group-title="Movistar", M+ Drama
 http://100.116.164.53:6878/ace/getstream?id=fc469b1e22f9a75bf7079995876955b9b293ef7e
 #EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/MINDI.png" tvg-id="M+ Indie HD" group-title="Movistar", M+ Indie
