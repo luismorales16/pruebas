@@ -41,10 +41,6 @@ http://100.116.164.53:6878/ace/getstream?id=fc469b1e22f9a75bf7079995876955b9b293
 http://100.116.164.53:6878/ace/getstream?id=205cf36437bf4e0643398f62f212832d4b8e271f
 #EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/DCESP.png" tvg-id="M+ Cine Español" group-title="Movistar", M+ Cine Español
 http://100.116.164.53:6878/ace/getstream?id=dc044c79fcde8ed69ed4c878643b09f09e7ccb72
-#EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/MAXAVA.png" tvg-id="HBO Max Avances" group-title="Movistar", HBO Max Avances
-http://100.116.164.53:6878/ace/getstream?id=039719b35e6987a9b5888a8f4b903b3d31d2552d
-#EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/SKYSHO.png" tvg-id="SkyShowtime" group-title="Movistar", SkyShowtime 1
-http://100.116.164.53:6878/ace/getstream?id=d98f8926ec3c7c403cec32530f2ab7725cf88bcf
 #EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/TCM.png" tvg-id="TCM HD" group-title="Movistar", TCM
 plugin://plugin.video.movistarplus/?action=play&stype=tv&id=TCM&url=https%3A%2F%2Ftcm-dash-movistarplus.emisiondof6.com%2Fmanifest.mpd&session_request=%7B%22contentID%22%3A%22TCM%22%2C+%22streamType%22%3A%22CHN%22%7D&cas_id=4603
 #EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/SET.png" tvg-id="AXN Movies HD" group-title="Movistar", AXN Movies
