@@ -102,9 +102,9 @@ http://100.116.164.53:6878/ace/getstream?id=173578a13c94732e3ab2860cb1d4d31fef35
 #EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/MLIGS2.png" tvg-id="LaLiga TV Hypermotion 2" group-title="Movistar", LALIGA TV HYPERMOTION 2
 plugin://plugin.video.movistarplus/?action=play&stype=tv&id=MLIGS2&url=https%3A%2F%2F2segdiv-dash-movistarplus.emisiondof6.com%2Fmanifest.mpd&session_request=%7B%22contentID%22%3A%22MLIGS2%22%2C+%22streamType%22%3A%22CHN%22%7D&cas_id=5127
 #EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/CHAPIO.png" tvg-id="M+ Liga de Campeones HD" group-title="Movistar", M+ Liga de Campeones HD
-http://100.116.164.53:6878/ace/getstream?id=e880ab7163b092526a6c85c578d04a5a66658b9e
+http://100.116.164.53:6878/ace/getstream?id=527bcff5a11d9f8a1b7e40328944e40775de35a4
 #EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/CHAPIO.png" tvg-id="M+ Liga de Campeones HD" group-title="Movistar", M+ Liga de Campeones
-http://100.116.164.53:6878/ace/getstream?id=a04015db1c03bf7b0f58702fb253da3c3f375f65
+http://100.116.164.53:6878/ace/getstream?id=6858c9d0c04a399ad6c63c06d1fd84adcf4f0962
 #EXTINF:-1 tvg-name="M+ Liga de Campeones 2 HD" tvg-id="M+ Liga de Campeones 2 HD" tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/CHAP1.png"  group-title="Movistar", M+ Liga de Campeones 2 HD
 http://100.116.164.53:6878/ace/getstream?id=ac48e2c2212e9e8a5b9030cc1f915f4ec1d5e7ab
 #EXTINF:-1 tvg-name="M+ Liga de Campeones 2 HD" tvg-id="M+ Liga de Campeones 2 HD" tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/CHAP1.png"  group-title="Movistar", M+ Liga de Campeones 2
