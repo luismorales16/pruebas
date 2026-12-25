@@ -56,9 +56,9 @@ http://100.116.164.53:6878/ace/getstream?id=b0eabe0fdd02fdd165896236765a9b753a2f
 #EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/DAZBA.png" tvg-id="DAZN Baloncesto" group-title="Movistar", DAZN Baloncesto
 http://100.116.164.53:6878/ace/getstream?id=7b9da56bdb17a2ac2c8b65cf049c90095598e8aa
 #EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/DAZB2.png" tvg-id="DAZN Baloncesto 2" group-title="Movistar", DAZN Baloncesto 2
-http://100.116.164.53:6878/ace/getstream?id=853129258a5cb51f27829eddb934e58b45978344
+http://100.116.164.53:6878/ace/getstream?id=e02c30c1dc3d5f95efd87042c563227e7340a981
 #EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/DAZB3.png" tvg-id="DAZN Baloncesto 3" group-title="Movistar", DAZN Baloncesto 3
-http://100.116.164.53:6878/ace/getstream?id=bae1c442374149769b4ab96b540bbdc0db821ec3
+http://100.116.164.53:6878/ace/getstream?id=4ec6b90ce1d7a7277cb7477100793096145db57f
 #EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/MLIG2.png" tvg-id="M+ LaLiga 3 HD" group-title="Movistar", M+ LALIGA 3
 http://100.116.164.53:6878/ace/getstream?id=571ce113b9d600a145766443d7417eccab2e1846
 #EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/MLIG3.png" tvg-id="M+ LaLiga 4" group-title="Movistar", M+ LALIGA 4
