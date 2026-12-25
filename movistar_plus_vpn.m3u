@@ -142,7 +142,7 @@ http://100.116.164.53:6878/ace/getstream?id=b0eabe0fdd02fdd165896236765a9b753a2f
 #EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/DAZBA.png" tvg-id="DAZN Baloncesto" group-title="Movistar", DAZN Baloncesto
 http://100.116.164.53:6878/ace/getstream?id=38ec986fe6fc28a46b42b31dceb1eefdec9ce69f
 #EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/DAZB2.png" tvg-id="DAZN Baloncesto 2" group-title="Movistar", DAZN Baloncesto 2
-http://100.116.164.53:6878/ace/getstream?id=853129258a5cb51f27829eddb934e58b45978344
+http://100.116.164.53:6878/ace/getstream?id=e02c30c1dc3d5f95efd87042c563227e7340a981
 #EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/DAZB3.png" tvg-id="DAZN Baloncesto 3" group-title="Movistar", DAZN Baloncesto 3
 http://100.116.164.53:6878/ace/getstream?id=fe48d555750682f9dd02430a33f8d74ec15e5ae6
 #EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/ESP.png" tvg-id="Eurosport 1 HD" group-title="Movistar", Eurosport 1
